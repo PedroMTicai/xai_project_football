@@ -1,0 +1,6 @@
+id,split,in_sample,reason,player,team,competition,season,minute,x,y,body_part,shot_type,is_goal,xg_v2,statsbomb_xg
+0deea8c4-4681-4d78-9e73-a2bbb8f5ca2e,test,False,goal with lowest xG (test),Samuel Eto''o Fils,Barcelona,La Liga,2006/2007,2,82.3,47.2,Right Foot,Open Play,1,0.007482642,0.0069834264
+04804514-faa4-4719-b6dc-a32d637fb104,test,False,goal with lowest xG (test),Nathan Redmond,Norwich City,Premier League,2015/2016,68,88.5,44.5,Right Foot,Open Play,1,0.008941081,0.023647962
+32465342-0d5d-4dc6-a35a-ef3b00348139,test,False,miss with highest xG (test),Jeffrey Schlupp,Leicester City,Premier League,2015/2016,29,117.3,36.8,Left Foot,Open Play,0,0.9125,0.8362313
+bae4ea65-437d-4352-804d-3645e8ae163e,test,False,miss with highest xG (test),Deyverson Brum Silva Acosta,Levante UD,La Liga,2015/2016,8,112.1,39.6,Left Foot,Open Play,0,0.90409154,0.7606311
+0e865b8f-c98f-4109-abac-9c81a6726b6d,train,True,Messi's lowest-xG goal,Lionel Andrés Messi Cuccittini,Paris Saint-Germain,Ligue 1,2022/2023,54,90.2,36.4,Left Foot,Open Play,1,0.013057664,0.026591646

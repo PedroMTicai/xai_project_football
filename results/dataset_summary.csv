@@ -1,0 +1,15 @@
+level,group,shots,matches,goal_rate
+all,all,61176,2488,0.10149404995423042
+split,test,9040,373,0.1
+split,train,42848,1742,0.10217513069454817
+split,val,9288,373,0.0998062015503876
+competition,1. Bundesliga,1738,68,0.10586881472957423
+competition,African Cup of Nations,1162,52,0.08433734939759036
+competition,Copa America,741,32,0.08502024291497975
+competition,FIFA World Cup,3068,128,0.09354628422425032
+competition,La Liga,20936,867,0.11759648452426442
+competition,Ligue 1,10235,435,0.1003419638495359
+competition,Major League Soccer,146,6,0.0821917808219178
+competition,Premier League,10735,418,0.09296693060083838
+competition,Serie A,9877,380,0.0868684823326921
+competition,UEFA Euro,2538,102,0.08668242710795902

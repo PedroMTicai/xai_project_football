@@ -1,0 +1,12 @@
+{
+  "v1": {
+    "ale_distance_decreasing_frac": 0.7222222222222222,
+    "ale_distance_spearman": -0.9665288385658838,
+    "head_minus_foot_mean_xg": -0.052737195044755936
+  },
+  "v2": {
+    "ale_distance_decreasing_frac": 0.5789473684210527,
+    "ale_distance_spearman": -0.9533834586466164,
+    "head_minus_foot_mean_xg": -0.04023761674761772
+  }
+}

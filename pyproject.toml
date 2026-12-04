@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xgxai"
+version = "0.1.0"
+description = "Explainable Expected Goals (xG) case study on StatsBomb Open Data"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: slower tests (DiCE, retraining loops)"]
+filterwarnings = ["ignore::PendingDeprecationWarning:shap.*", "ignore::DeprecationWarning:dice_ml.*", "ignore:The inplace keyword:Warning"]
+
+[tool.setuptools.package-data]
+xgxai = ["py.typed"]
